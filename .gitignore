@@ -9,3 +9,8 @@ out/prev_*.gif
 # OS noise
 .DS_Store
 Thumbs.db
+
+# scratch QA previews
+out/verify*.png
+out/size_compare.png
+out/roundtrip_*.png
