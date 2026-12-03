@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Generator preview GIFs (regenerable; keep the .cur sets)
+out/prev_*.gif
+
+# OS noise
+.DS_Store
+Thumbs.db
